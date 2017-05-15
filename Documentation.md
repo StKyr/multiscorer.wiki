@@ -1,6 +1,7 @@
 Welcome to the multiscorer wiki!  
 
 # How To Use
+*This is the complete API documentation. For examples of use see [Examples Wiki](https://github.com/StKyr/multiscorer/wiki/Examples).*
 
 ## `multiscorer.MultiScorer` class:
 Use this class to encapsulate and/or aggregate multiple scoring functions so that it can be passed as an argument for scoring in scikit's `cross_val_score` function.  
