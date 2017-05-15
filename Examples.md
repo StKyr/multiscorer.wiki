@@ -1,6 +1,6 @@
 # Examples
 Here, some examples demonstrating different use cases of `MultiScorer` are show.  
-For the exact documentation see **Documentation** Wiki page.
+For the exact documentation see [Documentation Wiki page](https://github.com/StKyr/multiscorer/wiki/Documentation).
 
 For all examples below let's assume that the following code is proceeding them:
 ```python
