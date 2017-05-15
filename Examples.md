@@ -116,11 +116,12 @@ Fold 3:
 
 ----
 
-3. ### Handling specific metric results seperately:
-The reason this module asks for names when defining the metrics to be used is to easily retrieve specific scores easily. This can be done by using the `metric` parameter of `get_results()` method:
+3. ## Handling specific metric results seperately:
+The reason this module asks for names when defining the metrics to be used is to easily retrieve specific scores easily.
+This can be done by using the `metric` parameter of `get_results()` method:
 ```python
 ...
-print('Average accuracy score: %.3f' % (np.average(scorer.get_results['accuracy'])))
+print('Average accuracy score: %.3f' % (np.average(scorer.get_results(metric='accuracy'))))
 ```
 **Note**: The name `'accuracy'` has been given by us, when initializing our scorer.
 
@@ -199,10 +200,11 @@ The functions defined in the code above are used to compute elementwise the aver
 As you may see, the result of `confusion_matrix` metric is kind of miscellaneous, so it doesn't make sense to be parsed with the rest of the numeric results. That is why we made a specific call for that.  
 **Note**: Parameter `fold='all'` is redundant since 'all' is the default value.
 
+--------------------------
 
-4. ### Using custom metrics in MultiScorer
+4. ## Using custom metrics in MultiScorer
 MultiScorer is built to support the use of _sklearn_'s metric functions, however any function that has as signature `metric(y, yPred, **kwargs)` can be used, with any return value.  
-This way you can implement your own metrics and use them alongside built in ones:
+This way you can implement your own metrics and use them alongside builtin ones:
 ```python
 ...
 def dummy_metric(y, yPred, useless_param="I won't be used."):
