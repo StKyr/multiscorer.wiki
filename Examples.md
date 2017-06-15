@@ -203,8 +203,8 @@ As you may see, the result of `confusion_matrix` metric is kind of miscellaneous
 --------------------------
 
 4. ## Using custom metrics in MultiScorer
-MultiScorer is built to support the use of _sklearn_'s metric functions, however any function that has as signature `metric(y, yPred, **kwargs)` can be used, with any return value.  
-This way you can implement your own metrics and use them alongside builtin ones:
+MultiScorer is built to support the use of _sklearn_'s metric functions, however any function that has `metric(y, yPred, **kwargs)` as signature can be used, with any return value.  
+This way you can implement your own metrics and use them alongside built-in ones:
 ```python
 ...
 def dummy_metric(y, yPred, useless_param="I won't be used."):
